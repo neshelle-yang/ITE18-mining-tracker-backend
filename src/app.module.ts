@@ -3,6 +3,10 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
+import { AuthModule } from './auth/auth.module';
+import { Employee } from './employees/entities/employee.entity';
+import { Role } from './roles/entities/role.entity';
+import { EquipmentModule } from './equipment/equipment.module';
 
 @Module({
   imports: [
@@ -19,10 +23,13 @@ import { AppService } from './app.service';
         username: config.get<string>('DB_USERNAME'),
         password: config.get<string>('DB_PASSWORD'),
         database: config.get<string>('DB_DATABASE'),
+        entities: [Employee, Role],
         autoLoadEntities: true,
         synchronize: false,
       }),
     }),
+    AuthModule,
+    EquipmentModule,
   ],
   controllers: [AppController],
   providers: [AppService],
