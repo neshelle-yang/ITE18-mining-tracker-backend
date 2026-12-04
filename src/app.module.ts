@@ -8,6 +8,7 @@ import { Employee } from './employees/entities/employee.entity';
 import { Role } from './roles/entities/role.entity';
 import { EquipmentModule } from './equipment/equipment.module';
 import { InventoryItemsModule } from './inventory-items/inventory-items.module';
+import { WorkOrdersModule } from './work-orders/work-orders.module';
 
 @Module({
   imports: [
@@ -32,6 +33,7 @@ import { InventoryItemsModule } from './inventory-items/inventory-items.module';
     AuthModule,
     EquipmentModule,
     InventoryItemsModule,
+    WorkOrdersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
