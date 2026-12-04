@@ -7,6 +7,7 @@ import { AuthModule } from './auth/auth.module';
 import { Employee } from './employees/entities/employee.entity';
 import { Role } from './roles/entities/role.entity';
 import { EquipmentModule } from './equipment/equipment.module';
+import { InventoryItemsModule } from './inventory-items/inventory-items.module';
 
 @Module({
   imports: [
@@ -30,6 +31,7 @@ import { EquipmentModule } from './equipment/equipment.module';
     }),
     AuthModule,
     EquipmentModule,
+    InventoryItemsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
