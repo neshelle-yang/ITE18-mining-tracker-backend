@@ -9,6 +9,9 @@ import { Role } from './roles/entities/role.entity';
 import { EquipmentModule } from './equipment/equipment.module';
 import { InventoryItemsModule } from './inventory-items/inventory-items.module';
 import { WorkOrdersModule } from './work-orders/work-orders.module';
+import { EmployeesModule } from './employees/employees.module';
+import { SitesModule } from './sites/sites.module';
+import { SuppliersModule } from './suppliers/suppliers.module';
 
 @Module({
   imports: [
@@ -34,6 +37,9 @@ import { WorkOrdersModule } from './work-orders/work-orders.module';
     EquipmentModule,
     InventoryItemsModule,
     WorkOrdersModule,
+    EmployeesModule,
+    SitesModule,
+    SuppliersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
